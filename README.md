@@ -1,2 +1,2 @@
 # AI_Hologram_frontend
-Just a demo version of AI model
+Just a demo frontend of AI model
